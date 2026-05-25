@@ -1,0 +1,6 @@
+
+docs/solution/
+*.db
+wallet_*.dat
+GOethrum.exe
+*.exe
